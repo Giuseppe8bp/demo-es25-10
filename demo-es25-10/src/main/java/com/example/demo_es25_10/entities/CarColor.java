@@ -1,11 +1,11 @@
-package com.example.demo_es25_10;
+package com.example.demo_es25_10.entities;
 
-public enum EnumColore {
+public enum CarColor {
 
-    YELLOW("YELLOW"), GREEN("GR"), RED("RED");
+    YELLOW, GREEN, RED;
 
-    private String color;
+    /*private String color;
     EnumColore(String color) {
         this.color=color;
-    }
+    }*/
 }

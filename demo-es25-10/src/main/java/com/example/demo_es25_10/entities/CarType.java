@@ -1,12 +1,5 @@
-package com.example.demo_es25_10;
+package com.example.demo_es25_10.entities;
 
-public enum EnumType {
-    UTILITARIA("UT"),BERLINE("BE"), SUV("SV");
-    private String type;
-    EnumType(String type) {
-        this.type=type;
-    }
-
-
-
+public enum CarType {
+    UTILITARIA,BERLINA, SUV;
 }
